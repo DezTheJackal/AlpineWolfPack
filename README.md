@@ -62,14 +62,14 @@ apk add bash curl wget nmap bind-tools whois netcat-openbsd python3 openssl git
 
 **Option 1: Git Clone**
 ```sh
-git clone https://github.com/YOUR-USERNAME/AlpineWolfPack.git
+https://github.com/DezTheJackal/AlpineWolfPack.git
 cd AlpineWolfPack
 chmod +x alpinewolfpack.sh
 ```
 
 **Option 2: Direct Download**
 ```sh
-curl -o alpinewolfpack.sh https://raw.githubusercontent.com/YOUR-USERNAME/AlpineWolfPack/main/alpinewolfpack.sh
+curl -o alpinewolfpack.sh https://raw.githubusercontent.com/DezTheJackal/AlpineWolfPack/main/alpinewolfpack.sh
 chmod +x alpinewolfpack.sh
 ```
 
